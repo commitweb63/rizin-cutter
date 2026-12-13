@@ -123,3 +123,4 @@ Yes. Cutter can save a project that stores flags, function names, comments, and 
 Rizin Cutter is developed by the Rizin project and distributed under the LGPLv3. Windows, Qt, and other product names are trademarks of their respective owners. Feature availability depends on the Cutter and Rizin versions bundled with your download.
 
 <!-- m:3b157476e7 -->
+
